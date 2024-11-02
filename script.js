@@ -1,4 +1,4 @@
-// /////////////////////////////////////////////////// animation scroll //////////////////////////////////////////////////
+// animation scroll
 document.addEventListener('scroll', () => {
   if (document.documentElement.scrollTop > 50) {
     document.getElementById('nav').style.backgroundColor = 'rgb(3,15,28,1)'
@@ -7,7 +7,7 @@ document.addEventListener('scroll', () => {
     document.getElementById('nav').style.backgroundColor = 'rgb(3,15,28,0.5)'
   }
 })
-// /////////////////////////////////////////////////// Menyu left drop //////////////////////////////////////////////////
+// Menyu left drop
 function openNav() {
   document.getElementById("mySidenav").style.width = "250px";
 }
@@ -15,7 +15,7 @@ function openNav() {
 function closeNav() {
   document.getElementById("mySidenav").style.width = "0";
 }
-// /////////////////////////////////////////////////// Preloader //////////////////////////////////////////////////
+// Preloader
 document.body.onload = () => {
   setTimeout(() => {
     var preloader = document.getElementById('pageLoader');
@@ -24,9 +24,9 @@ document.body.onload = () => {
     }
   }, 2000)
 }
-// /////////////////////////////////////////////////// Lang //////////////////////////////////////////////////
+// Lang
 document.getElementById('uz').addEventListener('click', () => {
-  // ************************************Menyu******************************************** \\
+  // Menyu \\
   document.getElementById('lan').innerHTML = 'Uy';
   document.getElementById('lan1').innerHTML = 'Bizning ishlarimiz';
   document.getElementById('lan2').innerHTML = 'Kompaniya haqida';
@@ -39,11 +39,11 @@ document.getElementById('uz').addEventListener('click', () => {
   document.getElementById('lan5').innerHTML = 'Qayta qo`ng`iroq';
   document.getElementById('lan4_1').innerHTML = 'Ofis manzili:';
   document.getElementById('lan5_1').innerHTML = 'O`zbekiston, P9XV+JV8, Buxoro, Buxoro Viloyati';
-  // ************************************Header******************************************** \\
+  // Header \\
   document.getElementById('lan6').innerHTML = 'Zanglamaydigan temir';
   document.getElementById('lan7').innerHTML = 'innovatsiya, ishonchlilik, chidamlilik';
   document.getElementById('lan8').innerHTML = 'Narxini bilish';
-  // ************************************content******************************************** \\
+  // content \\
   document.getElementById('lan9').innerHTML = 'Kompaniya haqida';
   document.getElementById('lan10').innerHTML = 'Birja tashkil etilgan yil';
   document.getElementById('lan11').innerHTML = 'Yiliga mijozlar';
@@ -70,7 +70,7 @@ document.getElementById('uz').addEventListener('click', () => {
   document.getElementById('lan32').innerHTML = 'Sizning eng yovvoyi g`oyalaringiz poydevori';
   document.getElementById('lan33').innerHTML = 'Har qanday makon uchun zamonaviy echimlar';
   document.getElementById('lan34').innerHTML = 'Biz iz qoldiradigan mahsulotlarni yaratamiz';
-  // ************************************content1******************************************** \\
+  // content1 \\
   document.getElementById('lan35').innerHTML = 'Bizning afzalliklarimiz';
   document.getElementById('lan36').innerHTML = 'Faqat yuqori sifat';
   document.getElementById('lan37').innerHTML = 'ARZON';
@@ -79,7 +79,7 @@ document.getElementById('uz').addEventListener('click', () => {
   document.getElementById('lan40').innerHTML = 'Hammasi o`z vaqtida';
   document.getElementById('lan41').innerHTML = 'KAFOLATLI';
   document.getElementById('lan42').innerHTML = 'Sifatlar';
-  // ************************************content2******************************************** \\
+  // content2 \\
   document.getElementById('lan43').innerHTML = 'Bizning mahsulotlarimiz';
   document.getElementById('lan44').innerHTML = 'Zanglamaydigan temirdan yasalgan tokchalar';
   document.getElementById('lan45').innerHTML = 'Sizning interyeringiz uchun zamonaviy va amaliy yechimga aylanadigan zanglamaydigan temirdan yasalgan tokchalarga buyurtma bering. Mustahkam, bardoshli va buyurtma asosida tayyorlangan tokchalarimiz har qanday uyga juda mos tushadi.';
@@ -87,7 +87,7 @@ document.getElementById('uz').addEventListener('click', () => {
   document.getElementById('lan47').innerHTML = '"Steel Comfort" to`plamidagi stulimiz bilan o`ziga xos qulaylik va uslub muhitini yarating. Minimalist dizayn va maksimal qulaylikning mukammal kombinatsiyasi. Bardoshli zanglamaydigan temirdan yasalgan ramka chidamlilikni ta`minlaydi, yumshoq qoplama esa hashamatni oshiradi';
   document.getElementById('lan48').innerHTML = 'Oshxona tizimi';
   document.getElementById('lan49').innerHTML = '"Steel Gourmet" to`plamidagi oshxona tizimimiz yordamida uyingizda zamonaviy va funktsional markaz yarating. Ushbu minimalist zanglamaydigan temirdan va yog`ochdan tayyorlangan oshxona jihozi oqlangan dizayn va amaliylikni mukammal birlashtiradi.';
-  // ************************************content3******************************************** \\
+  // content3 \\
   document.getElementById('lan50').innerHTML = 'Mahsulotlarimiz haqida';
   document.getElementById('lan51').innerHTML = 'Panjara';
   document.getElementById('lan51_1').innerHTML = 'Panjara';
@@ -105,7 +105,7 @@ document.getElementById('uz').addEventListener('click', () => {
   document.getElementById('lan59_1').innerHTML = 'Yuvish vannalari';
   document.getElementById('lan60').innerHTML = 'Oshxona anjomlari yuqori texnologiyali temirdan yasalgan qalinligi 1,2 mm - 1,5 mm bo`lgan materialning mukammal ishlash ko`rsatkichlari bilan. Metall vannaning chidamliligi va yuqori quvvat zaxirasi bor, uskunani tozalash oson va mustahkam ko`rinishga ega; Mutlaq yong`in xavfsizligi, namlik, mog`or va chiriyotganlarga chidamliligi mahsulotni odamlar gavjum joylarda ishlatish uchun xavfsiz qiladi. <br> Yuvish joylari davlat muassasalarining ajralmas qismi hisoblanadi: oshxonalar, sanatoriylar, pansionatlar, sog`lomlashtirish oromgohlari. Ko`p miqdordagi idishlar, sabzavotlar va mevalarni ehtiyotkorlik bilan qayta ishlash zarurati korxona egalarini funktsional va amaliy mahsulotlarni tanlashga majbur qiladi. Yuqori sifatli zanglamaydigan temirdan yasalgan yuvish vannasi sanoat miqyosidagi oshxonalar yoki xususiy hududlarni to`g`ri tartibga solish uchun eng maqbul echimdir.';
   document.getElementById('lan60_1').innerHTML = 'Oshxona anjomlari yuqori texnologiyali temirdan yasalgan qalinligi 1,2 mm - 1,5 mm bo`lgan materialning mukammal ishlash ko`rsatkichlari bilan. Metall vannaning chidamliligi va yuqori quvvat zaxirasi bor, uskunani tozalash oson va mustahkam ko`rinishga ega; Mutlaq yong`in xavfsizligi, namlik, mog`or va chiriyotganlarga chidamliligi mahsulotni odamlar gavjum joylarda ishlatish uchun xavfsiz qiladi. <br> Yuvish joylari davlat muassasalarining ajralmas qismi hisoblanadi: oshxonalar, sanatoriylar, pansionatlar, sog`lomlashtirish oromgohlari. Ko`p miqdordagi idishlar, sabzavotlar va mevalarni ehtiyotkorlik bilan qayta ishlash zarurati korxona egalarini funktsional va amaliy mahsulotlarni tanlashga majbur qiladi. Yuqori sifatli zanglamaydigan temirdan yasalgan yuvish vannasi sanoat miqyosidagi oshxonalar yoki xususiy hududlarni to`g`ri tartibga solish uchun eng maqbul echimdir.';
-  // ************************************content4******************************************** \\
+  // content4 \\
   document.getElementById('lan61').innerHTML = 'Bizning hamkorlarimiz';
   document.getElementById('lan62').innerHTML = 'Qayta qo`ng`iroqni buyurtma qiling';
   document.getElementById('lan63').innerHTML = '10 daqiqa ichida menejerlarimiz siz bilan bog`lanishadi';
@@ -113,19 +113,19 @@ document.getElementById('uz').addEventListener('click', () => {
   document.getElementById('lan65').placeholder = '*Telefon :';
   document.getElementById('lan66').placeholder = 'Izoh fa fikrlar :';
   document.getElementById('lan67').innerHTML = 'YUBORISH';
-  // ************************************Footer******************************************** \\
+  // Footer \\
   document.getElementById('lan68').innerHTML = 'Biz doimo aloqadamiz';
   document.getElementById('lan69').innerHTML = 'Ishonch telefon raqami:';
   document.getElementById('lan70').innerHTML = 'Ofis manzili:';
   document.getElementById('lan71').innerHTML = 'O`zbekiston, P9XV+JV8, Buxoro, Buxoro Viloyati';
   
-  // ************************************border******************************************** \\
+  // border \\
   document.getElementById('uz').style.borderBottom = '1px solid rgb(255, 80, 243)';
   document.getElementById('ru').style.borderBottom = 'none';
   document.getElementById('eng').style.borderBottom = 'none';
 })
 document.getElementById('ru').addEventListener('click', () => {
-  // ************************************Menyu******************************************** \\
+  // Menyu \\
   document.getElementById('lan').innerHTML = 'Главная';
   document.getElementById('lan1').innerHTML = 'Наши работы';
   document.getElementById('lan2').innerHTML = 'О компании';
@@ -138,11 +138,11 @@ document.getElementById('ru').addEventListener('click', () => {
   document.getElementById('lan5').innerHTML = 'Обратная связь';
   document.getElementById('lan4_1').innerHTML = 'Адрес офиса:';
   document.getElementById('lan5_1').innerHTML = 'Узбекистан, P9XV+JV8, Buxoro, Buxoro Viloyati';
-  // ************************************Header******************************************** \\
+  // Header \\
   document.getElementById('lan6').innerHTML = 'Нержавеющая сталь';
   document.getElementById('lan7').innerHTML = 'Инновации, Надежность, Долговечность';
   document.getElementById('lan8').innerHTML = 'Узнать цену';
-  // ************************************content******************************************** \\
+  // content \\
   document.getElementById('lan9').innerHTML = 'О Компании';
   document.getElementById('lan10').innerHTML = 'Год основания биржи';
   document.getElementById('lan11').innerHTML = 'Клиентов в год';
@@ -169,7 +169,7 @@ document.getElementById('ru').addEventListener('click', () => {
   document.getElementById('lan32').innerHTML = 'Кузница ваших самых смелых идей';
   document.getElementById('lan33').innerHTML = 'Стильные решения для любого пространства';
   document.getElementById('lan34').innerHTML = 'Мы создаем изделия, которые оставляют след';
-  // ************************************content1******************************************** \\
+  // content1 \\
   document.getElementById('lan35').innerHTML = 'Наши преимущества';
   document.getElementById('lan36').innerHTML = 'Только высокое качество';
   document.getElementById('lan37').innerHTML = 'ГИБКИЕ';
@@ -178,7 +178,7 @@ document.getElementById('ru').addEventListener('click', () => {
   document.getElementById('lan40').innerHTML = 'Все точно в срок';
   document.getElementById('lan41').innerHTML = 'ГАРАНТИЯ';
   document.getElementById('lan42').innerHTML = 'Качества';
-  // ************************************content2******************************************** \\
+  // content2 \\
   document.getElementById('lan43').innerHTML = 'Наши продукты';
   document.getElementById('lan44').innerHTML = 'Cтеллажи из нержавеющей стали';
   document.getElementById('lan45').innerHTML = 'Закажите стеллажи из нержавеющей стали, которые станут стильным и практичным решением для вашего интерьера. Прочные, долговечные и изготовленные по индивидуальным параметрам, наши стеллажи идеально впишутся в любой дом.';
@@ -186,7 +186,7 @@ document.getElementById('ru').addEventListener('click', () => {
   document.getElementById('lan47').innerHTML = 'Создайте неповторимую атмосферу уюта и стиля с нашим креслом из коллекции "Steel Comfort". Идеальное сочетание минималистичного дизайна и максимального комфорта. Прочная рама из нержавеющей стали обеспечивает долговечность, а мягкая обивка добавляет роскоши';
   document.getElementById('lan48').innerHTML = 'Кухенная система';
   document.getElementById('lan49').innerHTML = 'Создайте стильный и функциональный центр вашего дома с нашей кухонной системой из коллекции "Steel Gourmet". Этот минималистичный кухонный блок из нержавеющей стали и дерева идеально сочетает в себе элегантный дизайн и практичность.';
-  // ************************************content3******************************************** \\
+  // content3 \\
   document.getElementById('lan50').innerHTML = 'О нашей продукции';
   document.getElementById('lan51').innerHTML = 'Перила';
   document.getElementById('lan51_1').innerHTML = 'Перила';
@@ -204,7 +204,7 @@ document.getElementById('ru').addEventListener('click', () => {
   document.getElementById('lan59_1').innerHTML = 'Ванны моечные';
   document.getElementById('lan60').innerHTML = 'Кухонный инвентарь изготовлен из высокотехнологичной стали толщиной 1,2 мм – 1,5 мм с отличной эксплуатационной характеристикой материала. Металлическая ванна обладает долговечностью и высоким прочностным запасом, инвентарь прост в санитарно-гигиенической обработке и имеет солидный облик. Абсолютная пожарная безопасность, стойкость к влаге, плесени и грибку делает изделие безопасным для применения в местах большого скопления людей. <br> Моечные зоны являются неотъемлемой частью общественных учреждений: столовых, санаториев, пансионатов, оздоровительных лагерей. Необходимость тщательной обработки большого количества посуды, овощей и фруктов вынуждает владельцев заведения подбирать функциональные и практичные изделия. Качественная ванна моечная из нержавеющей стали – это самое оптимальное решение для грамотного обустройства кухонных помещений промышленных масштабов или частных территорий.';
   document.getElementById('lan60_1').innerHTML = 'Кухонный инвентарь изготовлен из высокотехнологичной стали толщиной 1,2 мм – 1,5 мм с отличной эксплуатационной характеристикой материала. Металлическая ванна обладает долговечностью и высоким прочностным запасом, инвентарь прост в санитарно-гигиенической обработке и имеет солидный облик. Абсолютная пожарная безопасность, стойкость к влаге, плесени и грибку делает изделие безопасным для применения в местах большого скопления людей. <br> Моечные зоны являются неотъемлемой частью общественных учреждений: столовых, санаториев, пансионатов, оздоровительных лагерей. Необходимость тщательной обработки большого количества посуды, овощей и фруктов вынуждает владельцев заведения подбирать функциональные и практичные изделия. Качественная ванна моечная из нержавеющей стали – это самое оптимальное решение для грамотного обустройства кухонных помещений промышленных масштабов или частных территорий.';
-  // ************************************content4******************************************** \\
+  // content4 \\
   document.getElementById('lan61').innerHTML = 'Наши партнёры';
   document.getElementById('lan62').innerHTML = 'Закажите обратный звонок';
   document.getElementById('lan63').innerHTML = 'В течении 10 минут, наш менеджер свяжется с Вами';
@@ -212,19 +212,19 @@ document.getElementById('ru').addEventListener('click', () => {
   document.getElementById('lan65').placeholder = '*Телефон :';
   document.getElementById('lan66').placeholder = 'Комментарии :';
   document.getElementById('lan67').innerHTML = 'ОТПРАВИТЬ';
-  // ************************************Footer******************************************** \\
+  // Footer \\
   document.getElementById('lan68').innerHTML = 'Мы всегда на связи';
   document.getElementById('lan69').innerHTML = 'Телефон горячей линии:';
   document.getElementById('lan70').innerHTML = 'Адрес офиса:';
   document.getElementById('lan71').innerHTML = 'Узбекистан, P9XV+JV8, Buxoro, Buxoro Viloyati';
   
-  // ************************************border******************************************** \\
+  // border \\
   document.getElementById('uz').style.borderBottom = 'none';
   document.getElementById('ru').style.borderBottom = '1px solid rgb(255, 80, 243)';
   document.getElementById('eng').style.borderBottom = 'none';
 })
 document.getElementById('eng').addEventListener('click', () => {
-  // ************************************Menyu******************************************** \\
+  // Menyu \\
   document.getElementById('lan').innerHTML = 'Home';
   document.getElementById('lan1').innerHTML = 'Our works';
   document.getElementById('lan2').innerHTML = 'About';
@@ -237,11 +237,11 @@ document.getElementById('eng').addEventListener('click', () => {
   document.getElementById('lan5').innerHTML = 'Feedback';
   document.getElementById('lan4_1').innerHTML = 'Office address:';
   document.getElementById('lan5_1').innerHTML = 'Uzbekistan, P9XV+JV8, Bukhara, Bukhara Region';
-  // ************************************Header******************************************** \\
+  // Header \\
   document.getElementById('lan6').innerHTML = 'Stainless steel';
   document.getElementById('lan7').innerHTML = 'Innovation, Reliability, Durability';
   document.getElementById('lan8').innerHTML = 'Find out the price';
-  // ************************************content******************************************** \\
+  // content \\
   document.getElementById('lan9').innerHTML = 'About the Company';
   document.getElementById('lan10').innerHTML = 'Year of foundation of the exchange';
   document.getElementById('lan11').innerHTML = 'Clients per year';
@@ -268,7 +268,7 @@ document.getElementById('eng').addEventListener('click', () => {
   document.getElementById('lan32').innerHTML = 'The forge of your boldest ideas';
   document.getElementById('lan33').innerHTML = 'Stylish solutions for any space';
   document.getElementById('lan34').innerHTML = 'We create products that leave a mark';
-  // ************************************content1******************************************** \\
+  // content1 \\
   document.getElementById('lan35').innerHTML = 'Our advantages';
   document.getElementById('lan36').innerHTML = 'Only high quality';
   document.getElementById('lan37').innerHTML = 'FLEXIBLE';
@@ -277,7 +277,7 @@ document.getElementById('eng').addEventListener('click', () => {
   document.getElementById('lan40').innerHTML = 'Everything is exactly on time';
   document.getElementById('lan41').innerHTML = 'GUARANTEE';
   document.getElementById('lan42').innerHTML = 'Qualities';
-  // ************************************content2******************************************** \\
+  // content2 \\
   document.getElementById('lan43').innerHTML = 'Our products';
   document.getElementById('lan44').innerHTML = 'Stainless steel shelving';
   document.getElementById('lan45').innerHTML = 'Order stainless steel shelving units that will become a stylish and practical solution for your interior. Strong, durable and made to individual parameters, our shelving units will fit perfectly into any home.';
@@ -285,7 +285,7 @@ document.getElementById('eng').addEventListener('click', () => {
   document.getElementById('lan47').innerHTML = 'Create a unique atmosphere of coziness and style with our chair from the "Steel Comfort" collection. The perfect combination of minimalist design and maximum comfort. The durable stainless steel frame ensures durability, and the soft upholstery adds luxury';
   document.getElementById('lan48').innerHTML = 'Kitchen system';
   document.getElementById('lan49').innerHTML = 'Create a stylish and functional centerpiece for your home with our kitchen system from the Steel Gourmet collection. This minimalist kitchen unit made of stainless steel and wood perfectly combines elegant design and practicality.';
-  // ************************************content3******************************************** \\
+  // content3 \\
   document.getElementById('lan50').innerHTML = 'About our products';
   document.getElementById('lan51').innerHTML = 'Railings';
   document.getElementById('lan51_1').innerHTML = 'Railings';
@@ -303,7 +303,7 @@ document.getElementById('eng').addEventListener('click', () => {
   document.getElementById('lan59_1').innerHTML = 'Washing baths';
   document.getElementById('lan60').innerHTML = 'Kitchen equipment is made of high-tech steel with a thickness of 1.2 mm - 1.5 mm with excellent performance characteristics of the material. The metal bath has durability and a high strength reserve, the equipment is easy to sanitize and has a solid appearance. Absolute fire safety, resistance to moisture, mold and mildew makes the product safe for use in crowded places. <br> Washing areas are an integral part of public institutions: canteens, sanatoriums, boarding houses, health camps. The need to carefully process a large number of dishes, vegetables and fruits forces the owners of the establishment to select functional and practical products. A high-quality stainless steel sink is the best solution for the competent arrangement of industrial-scale kitchens or private areas.';
   document.getElementById('lan60_1').innerHTML = 'Kitchen equipment is made of high-tech steel with a thickness of 1.2 mm - 1.5 mm with excellent performance characteristics of the material. The metal bath has durability and a high strength reserve, the equipment is easy to sanitize and has a solid appearance. Absolute fire safety, resistance to moisture, mold and mildew makes the product safe for use in crowded places. <br> Washing areas are an integral part of public institutions: canteens, sanatoriums, boarding houses, health camps. The need to carefully process a large number of dishes, vegetables and fruits forces the owners of the establishment to select functional and practical products. A high-quality stainless steel sink is the best solution for the competent arrangement of industrial-scale kitchens or private areas.';
-  // ************************************content4******************************************** \\
+  // content4 \\
   document.getElementById('lan61').innerHTML = 'Our partners';
   document.getElementById('lan62').innerHTML = 'Request a call back';
   document.getElementById('lan63').innerHTML = 'Within 10 minutes, our manager will contact you.';
@@ -311,13 +311,13 @@ document.getElementById('eng').addEventListener('click', () => {
   document.getElementById('lan65').placeholder = '*Telephone :';
   document.getElementById('lan66').placeholder = 'Comments :';
   document.getElementById('lan67').innerHTML = 'SEND';
-  // ************************************Footer******************************************** \\
+  // Footer \\
   document.getElementById('lan68').innerHTML = 'We are always in touch';
   document.getElementById('lan69').innerHTML = 'Hotline number:';
   document.getElementById('lan70').innerHTML = 'Office address:';
   document.getElementById('lan71').innerHTML = 'Uzbekistan, P9XV+JV8, Bukhara, Bukhara Region';
   
-  // ************************************border******************************************** \\
+  // border \\
   document.getElementById('uz').style.borderBottom = 'none';
   document.getElementById('ru').style.borderBottom = 'none';
   document.getElementById('eng').style.borderBottom = '1px solid rgb(255, 80, 243)';
